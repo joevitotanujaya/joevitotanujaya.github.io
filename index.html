@@ -18,6 +18,24 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2315120f'/%3E%3Cpath d='M19 7v13a5 5 0 0 1-10 0' fill='none' stroke='%23a5c8f0' stroke-width='2.4' stroke-linecap='round'/%3E%3C/svg%3E">
 <link rel="preload" href="ysabeau.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
+<style>
+.sekolah{display:flex;align-items:center;gap:20px}
+.logo{flex:none;display:grid;place-items:center;width:108px;height:84px;padding:10px;background:#fff;border-radius:6px}
+.logo img{display:block;max-width:100%;max-height:64px;width:auto;height:auto}
+.ipk{justify-content:space-between;margin-bottom:24px}
+.ipk .sekolah{min-width:0}
+.ipk .angka{font-size:clamp(64px,7vw,92px);margin:0}
+@media(max-width:560px){.ipk .angka{margin:16px 0 0 128px}}
+.thn{font-style:normal;white-space:nowrap}
+.bhs{display:flex;align-items:center;gap:14px;padding-left:clamp(18px,3vw,40px);border-left:1px solid rgb(243 237 226/.28)}
+.bhs a{display:flex;align-items:center;gap:8px;opacity:.6;transition:opacity .4s var(--ease),background-size .5s var(--ease)}
+.bhs a:hover,.bhs a[aria-current]{opacity:1}
+.bhs a[aria-current]{background-size:100% 1px}
+.bhs svg{display:block;width:21px;height:14px;border-radius:2px}
+@media(max-width:900px){.bhs{position:absolute;top:58px;right:20px;padding:0;border:0}}
+.baris .sekolah{display:flex;gap:20px}
+.baris .sekolah div b,.baris .sekolah div span{display:block}
+</style>
 </head>
 <body>
 
@@ -25,6 +43,7 @@
   <canvas id="titik" aria-hidden="true"></canvas>
   <nav class="top" aria-label="Navigasi utama">
     <a href="#tentang">Tentang</a><a href="#pengalaman">Pengalaman</a><a href="#proyek">Proyek</a><a href="#kontak">Kontak</a>
+    <div class="bhs" role="group" aria-label="Pilih bahasa"><a href="index.html" lang="id" hreflang="id" aria-label="Bahasa Indonesia" aria-current="page"><svg viewBox="0 0 30 20" aria-hidden="true"><path fill="#fff" d="M0 0h30v20H0z"/><path fill="#ce1126" d="M0 0h30v10H0z"/></svg>ID</a><a href="en.html" lang="en" hreflang="en" aria-label="English"><svg viewBox="0 0 60 40" aria-hidden="true"><path fill="#012169" d="M0 0h60v40H0z"/><path stroke="#fff" stroke-width="8" d="M0 0l60 40M60 0L0 40"/><path stroke="#c8102e" stroke-width="3.2" d="M0 0l60 40M60 0L0 40"/><path stroke="#fff" stroke-width="13" d="M30 0v40M0 20h60"/><path stroke="#c8102e" stroke-width="8" d="M30 0v40M0 20h60"/></svg>EN</a></div>
   </nav>
   <figure class="foto"><img src="joevito.webp" width="1053" height="1582" alt="Foto formal Joevito Tanujaya mengenakan jas hitam dan dasi biru"></figure>
   <h1 aria-label="Joevito Tanujaya"><span class="w" data-geser="-.10">Joevito</span> <span class="w" data-geser=".10">Tanujaya</span></h1>
@@ -179,9 +198,9 @@
 
     <section id="pendidikan">
       <h2>Pendidikan</h2>
-      <div class="ipk rv"><p class="angka"><span>IPK</span>3,72</p><div><h3>Universitas Bina Nusantara</h3><p class="soft">S1 Sistem Informasi, 2023 – 2027. Estimasi lulus Februari 2027.</p></div></div>
+      <div class="ipk rv"><div class="sekolah"><span class="logo"><img src="logo-binus.png" alt="Logo BINUS University" width="480" height="287"></span><div><h3>Universitas Bina Nusantara</h3><p class="soft">S1 Sistem Informasi, <i class="thn">2023 – 2027.</i><br>Estimasi lulus Februari 2027.</p></div></div><p class="angka"><span>IPK</span>3,72</p></div>
       <ul class="baris rv">
-        <li><b>SMA Tiara Kasih</b><span>IPS, 2020 – 2023</span></li>
+        <li class="sekolah"><span class="logo"><img src="logo-tiara-kasih.png" alt="Logo SMA Tiara Kasih" width="315" height="400"></span><div><b>SMA Tiara Kasih</b><span>IPS, 2020 – 2023</span></div></li>
       </ul>
     </section>
   </main>
